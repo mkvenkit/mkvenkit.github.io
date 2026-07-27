@@ -1,0 +1,100 @@
+<svg viewBox="0 0 720 508" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace,SFMono-Regular,monospace">
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#64748b"/></marker>
+    <marker id="arp" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#7c3aed"/></marker>
+  </defs>
+<rect width="720" height="508" fill="#ffffff" rx="10"/>
+<text x="360.0" y="28" text-anchor="middle" fill="#1e293b" font-size="16" font-weight="bold">Building and shifting one 16-bit frame per digit</text>
+<text x="360.0" y="47" text-anchor="middle" fill="#16a34a" font-size="11">shifted MSB first · latched only after all 16 bits are in · held ~1 ms, then the next digit</text>
+<text x="72.0" y="70" fill="#64748b" font-size="9">bit 15</text>
+<text x="648.0" y="70" text-anchor="end" fill="#64748b" font-size="9">bit 0</text>
+<rect x="72.0" y="78" width="36" height="40" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/>
+<text x="90.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">-</text>
+<text x="90.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">15</text>
+<rect x="108.0" y="78" width="36" height="40" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/>
+<text x="126.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">-</text>
+<text x="126.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">14</text>
+<rect x="144.0" y="78" width="36" height="40" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/>
+<text x="162.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">-</text>
+<text x="162.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">13</text>
+<rect x="180.0" y="78" width="36" height="40" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/>
+<text x="198.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">-</text>
+<text x="198.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">12</text>
+<rect x="216.0" y="78" width="36" height="40" fill="#fde7c9" stroke="#d97706" stroke-width="1"/>
+<text x="234.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">G4</text>
+<text x="234.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">11</text>
+<rect x="252.0" y="78" width="36" height="40" fill="#fde7c9" stroke="#d97706" stroke-width="1"/>
+<text x="270.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">G3</text>
+<text x="270.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">10</text>
+<rect x="288.0" y="78" width="36" height="40" fill="#fde7c9" stroke="#d97706" stroke-width="1"/>
+<text x="306.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">G2</text>
+<text x="306.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">9</text>
+<rect x="324.0" y="78" width="36" height="40" fill="#fde7c9" stroke="#d97706" stroke-width="1"/>
+<text x="342.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">G1</text>
+<text x="342.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">8</text>
+<rect x="360.0" y="78" width="36" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="378.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">DP</text>
+<text x="378.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">7</text>
+<rect x="396.0" y="78" width="36" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="414.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">g</text>
+<text x="414.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">6</text>
+<rect x="432.0" y="78" width="36" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="450.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">f</text>
+<text x="450.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">5</text>
+<rect x="468.0" y="78" width="36" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="486.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">e</text>
+<text x="486.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">4</text>
+<rect x="504.0" y="78" width="36" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="522.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">d</text>
+<text x="522.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">3</text>
+<rect x="540.0" y="78" width="36" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="558.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">c</text>
+<text x="558.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">2</text>
+<rect x="576.0" y="78" width="36" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="594.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">b</text>
+<text x="594.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">1</text>
+<rect x="612.0" y="78" width="36" height="40" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="630.0" y="96" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">a</text>
+<text x="630.0" y="111" text-anchor="middle" fill="#64748b" font-size="8">0</text>
+<line x1="72.0" y1="124" x2="216.0" y2="124" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="144.0" y="140" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="bold">unused</text>
+<line x1="216.0" y1="124" x2="360.0" y2="124" stroke="#d97706" stroke-width="1.4"/>
+<text x="288.0" y="140" text-anchor="middle" fill="#d97706" font-size="10" font-weight="bold">U2  digit select (one-hot)</text>
+<line x1="360.0" y1="124" x2="648.0" y2="124" stroke="#2563eb" stroke-width="1.4"/>
+<text x="504.0" y="140" text-anchor="middle" fill="#2563eb" font-size="10" font-weight="bold">U1  segments  DP g f e d c b a</text>
+<text x="360.0" y="220" text-anchor="middle" fill="#1e293b" font-size="12" font-weight="bold">shift-out state machine</text>
+<rect x="40.0" y="236" width="130" height="54" rx="8" fill="#f8fafc" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="105.0" y="257" text-anchor="middle" fill="#7c3aed" font-size="12" font-weight="bold">LOAD</text>
+<text x="105.0" y="272" text-anchor="middle" fill="#64748b" font-size="8.5">copy frame</text>
+<text x="105.0" y="284" text-anchor="middle" fill="#64748b" font-size="8.5">into shift reg</text>
+<line x1="170.0" y1="263.0" x2="210.0" y2="263.0" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arp)"/>
+<rect x="210.0" y="236" width="130" height="54" rx="8" fill="#f8fafc" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="275.0" y="257" text-anchor="middle" fill="#7c3aed" font-size="12" font-weight="bold">SHIFT</text>
+<text x="275.0" y="272" text-anchor="middle" fill="#64748b" font-size="8.5">toggle srclk</text>
+<text x="275.0" y="284" text-anchor="middle" fill="#64748b" font-size="8.5">16 times</text>
+<line x1="340.0" y1="263.0" x2="380.0" y2="263.0" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arp)"/>
+<rect x="380.0" y="236" width="130" height="54" rx="8" fill="#f8fafc" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="445.0" y="257" text-anchor="middle" fill="#7c3aed" font-size="12" font-weight="bold">LATCH</text>
+<text x="445.0" y="272" text-anchor="middle" fill="#64748b" font-size="8.5">pulse rclk</text>
+<text x="445.0" y="284" text-anchor="middle" fill="#64748b" font-size="8.5">to output</text>
+<line x1="510.0" y1="263.0" x2="550.0" y2="263.0" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arp)"/>
+<rect x="550.0" y="236" width="130" height="54" rx="8" fill="#f8fafc" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="615.0" y="257" text-anchor="middle" fill="#7c3aed" font-size="12" font-weight="bold">DWELL</text>
+<text x="615.0" y="272" text-anchor="middle" fill="#64748b" font-size="8.5">hold ~1 ms</text>
+<text x="615.0" y="284" text-anchor="middle" fill="#64748b" font-size="8.5">next digit</text>
+<path d="M680.0 290 q 14,34 -320.0,34 q -320.0,0 -320.0,-34" fill="none" stroke="#7c3aed" stroke-width="1.4" stroke-dasharray="5 3" marker-end="url(#arp)"/>
+<text x="360.0" y="340" text-anchor="middle" fill="#7c3aed" font-size="9">loop over DIG1 -> DIG2 -> DIG3 -> DIG4 -> DIG1</text>
+<text x="40" y="386" fill="#1e293b" font-size="12" font-weight="bold">refresh timing</text>
+<text x="108" y="396" text-anchor="end" fill="#64748b" font-size="10">srclk</text>
+<path d="M120 392 L120 392 L134 392 L134 378 L148 378 L148 392 L162 392 L162 378 L176 378 L176 392 L190 392 L190 378 L204 378 L204 392 L218 392 L218 378 L232 378 L232 392 L246 392 L246 378 L260 378 L260 392 L274 392 L274 378 L288 378 L288 392 L318 392 L318 392 L438 392" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+<text x="190" y="422" text-anchor="middle" fill="#2563eb" font-size="8.5">16 shift pulses</text>
+<text x="190" y="422" text-anchor="middle" fill="#2563eb" font-size="8.5"> </text>
+<text x="108" y="448" text-anchor="end" fill="#64748b" font-size="10">rclk</text>
+<path d="M120 444 L120 444 L318 444 L318 430 L334 430 L334 444 L454 444" fill="none" stroke="#16a34a" stroke-width="1.6"/>
+<text x="326" y="474" text-anchor="middle" fill="#16a34a" font-size="8.5">latch</text>
+<line x1="334" y1="472" x2="454" y2="472" stroke="#d97706" stroke-width="1.3"/>
+<text x="394.0" y="486" text-anchor="middle" fill="#d97706" font-size="9">dwell ~1 ms</text>
+<text x="680" y="412" text-anchor="end" fill="#1e293b" font-size="10">4 digits x ~1 ms</text>
+<text x="680" y="428" text-anchor="end" fill="#16a34a" font-size="11" font-weight="bold">~250 Hz refresh</text>
+<text class="electronut-credit" x="708" y="500" text-anchor="end" font-family="ui-monospace,SFMono-Regular,monospace" font-size="9" fill="#9ca3af" opacity="0.8">© Electronut Labs</text>
+</svg>

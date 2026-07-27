@@ -81,7 +81,7 @@ featured_image: /images/humble-ice.jpg
 
   <li class="book-home__chapter-item">
     <div><strong><a href="/begin-fpga/ch06-7seg-pmod/">Project: 4×7-Segment PMOD</a></strong><br>
-    Drive a 4-digit 7-segment display PMOD — multiplexed scanning, BCD decoding, and a counter demo.</div>
+    Build a 4-digit stopwatch on the 7-segment PMOD - cascaded 74HC595 shift registers, binary to BCD with double dabble, time-multiplexed digits, and a single button read as start, stop, and reset.</div>
   </li>
 
   <li class="book-home__chapter-item">

@@ -1,0 +1,4 @@
+<div class="svg-fig">
+  <img class="svg-fig__img" src="{{ '/begin-fpga/figures/ch06-fig3-frame-timing.svg' | relative_url }}" alt="16-bit frame layout, shift-out state machine, and refresh timing">
+  <p class="svg-fig__caption"><strong>Figure 3.</strong> Each digit is one 16-bit frame: the low byte carries the segments for U1, the next nibble is the one-hot digit select for U2. A four-state machine loads the frame, shifts all 16 bits, pulses rclk once to latch, then dwells about 1 ms. Four digits give a refresh near 250 Hz.</p>
+</div>
