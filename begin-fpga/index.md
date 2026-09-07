@@ -13,20 +13,33 @@ featured_image: /images/humble-ice.jpg
 
 <div class="book-home__intro">
   <p>
+    <strong>A Magical Device</strong> <br/><br/>
+
     In March 2026, the IEEE dedicated a Milestone plaque to the field-programmable gate array (FPGA), honouring
-    Ross Freeman's 1984 invention and the Xilinx XC2064 that shipped a year later - with an 8 x 8 grid of
-    64 programmable logic blocks! Freeman's bet was that as transistors got cheap, flexibility would matter
+    Ross Freeman's 1984 invention and the Xilinx XC2064 that shipped a year later. Freeman's bet was that as transistors got cheap, flexibility would matter
     more than squeezing the performance out of every last one. Four decades on, that bet has paid off. FPGAs sit inside routers,
-    base stations, MRI scanners, and AI accelerators, and the workflow he started - describe the hardware,
-    compile it, load the bitstream - is pretty much the same as today's workflow. 
+    base stations, MRI scanners, AI accelerators - it has even reached Mars via the JPL Ingenuity helicopter! 
+    The workflow of describing the hardware, compiling it, and loading the bitstream - is pretty much the same today as it was 
+    when FPGAs were invented! 
+  </p>
+  <p>
+    When I first encoutered FPGAs, I was astounded. A chip with digital logic, which you could change by programming? Sounded like black magic! 
     
+
     I wanted to create an affordable FPGA 
     with a set of useful PMODs  
     still exactly what you will do in this book, except now on a board
     that costs less than a good dinner and with a toolchain that is entirely open source. That is what I set
     out to build: an affordable FPGA board, and a kit of genuinely useful PMODs to plug into it.
+
+    The XC2064 released in 1985 shipped with an 8 x 8 grid of 64 programmable logic blocks. The Lattice iCE40UP5k used in Humble iCE, 
+    which costs less than $10, chips with 
+
+
   </p>
   <p>
+    <strong>The Three Pieces</strong> <br/>
+
     <strong>The Humble iCE Cookbook</strong> is the third piece - a collection of practical FPGA projects built around 
     Humble iCE - a Lattice Semiconductor iCE40UP5K FPGA based development board with a built-in USB programmer.
     Each chapter takes a real project from idea to working hardware. You write the Verilog code,
@@ -36,6 +49,9 @@ featured_image: /images/humble-ice.jpg
     Along the way you will pick up the <m>digital design</m> fundamentals you need: logic, state machines,
     timing, and the Verilog HDL. You need only a basic knowledge of programming and electronics to 
     follow along. 
+  </p>
+  <p>
+    <strong>uC vs FPGA</strong>
   </p>
   <p>
     Unlike a printed book, this one is never finished. I will keep adding chapters, projects, and
