@@ -18,6 +18,8 @@ menu_settings:
       url: '/youtube/'
     - title: 'Blog'
       url: '/blog/'
+    - title: 'Music'
+      url: 'https://ragavox.com/'
     - title: 'About'
       url: '/about'
     - title: 'Contact'
